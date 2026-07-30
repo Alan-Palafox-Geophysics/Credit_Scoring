@@ -1,0 +1,3 @@
+# Ignorar datos pesados
+1.data/
+*.csv
